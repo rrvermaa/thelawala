@@ -1,8 +1,9 @@
+"use client";
+
+import Image from "next/image";
 import { useState } from "react";
 
-import logo from "./assets/logo.svg";
-
-export default function App() {
+export default function HomeDemo() {
   const [count, setCount] = useState(0);
   const [health, setHealth] = useState("not checked");
 
@@ -17,9 +18,9 @@ export default function App() {
 
   return (
     <main className="page">
-      <img src={logo} className="logo" alt="logo" />
-      <h1>Vite + React template</h1>
-      <p>Edit src/App.jsx and save to see hot reload.</p>
+      <Image src="/logo.svg" className="logo" alt="logo" width={96} height={96} priority />
+      <h1>Next.js template</h1>
+      <p>Edit src/app/page.jsx and save to see hot reload.</p>
       <button onClick={() => setCount((c) => c + 1)}>count is {count}</button>
       <button onClick={checkApi}>API health: {health}</button>
     </main>

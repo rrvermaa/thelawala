@@ -5,7 +5,7 @@
 **/.ruff_cache
 **/.mypy_cache
 **/node_modules
-**/dist
+**/.next
 **/.env
 src/ui
 tests
