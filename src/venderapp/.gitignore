@@ -1,0 +1,9 @@
+# The repo root .gitignore ignores lib/ (Python); Flutter keeps its source there.
+!lib/
+!lib/**
+
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+*.iml
